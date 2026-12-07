@@ -64,9 +64,8 @@ what you should confirm before sending the resume out.
 - **Layout**: single column, no tables, no text boxes, no header/footer, no
   icons or images (horizontal rules only), standard Helvetica/Arial, dark-blue
   section headings, contact details in the body, exactly two A4 pages.
-- **Omitted on purpose**: NoteKeep (portfolio only, no public repo), Pine and
-  Strength Training (linked from the portfolio but not public in the repo list),
-  and Tally Counter (near-duplicate of Counted).
+- **Omitted on purpose**: NoteKeep, Pine and Strength Training (portfolio
+  projects with no public repo) and Tally Counter (near-duplicate of Counted).
 
 No metrics, percentages, client names, job titles or dates were invented. Every
 number used comes from the CV or the sources above.
