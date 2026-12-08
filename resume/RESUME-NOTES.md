@@ -58,7 +58,8 @@ what you should confirm before sending the resume out.
   in C# and C++).
 - **Projects rewritten from the repos**: Door-Way's offline/white-label
   features, SME Tracker's ledger and encrypted backup, Counted's tests and CI,
-  bid-a-bilda's tender workflow, the Gini and Hill cipher calculators.
+  bid-a-bilda's tender workflow, the OTI Architects website build, and the Gini
+  and Hill cipher calculators.
 - **Four labelled skill groups** with ATS keywords for cybersecurity, IT
   support, data and digital transformation roles.
 - **Layout**: single column, no tables, no text boxes, no header/footer, no
