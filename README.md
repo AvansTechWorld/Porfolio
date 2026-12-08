@@ -27,4 +27,4 @@ Then open **Settings → Pages**, set **Source** to `Deploy from a branch`, choo
 
 - Resume download: replace `resume/Avaneesh-Oti-Resume.pdf` (keep the same file name). Only the PDF is published, so there is no editable copy online.
 - Photo: replace `assets/profile.jpg`.
-- Add live links to Scam Reporter, SevisBirth and NoteKeep in `index.html` if they are deployed. Keep source code private; projects link to the live site only.
+- Add live links to Scam Reporter and SevisBirth in `index.html` if they are deployed. Keep source code private; projects link to the live site only.
