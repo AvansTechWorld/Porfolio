@@ -71,44 +71,37 @@ what you should confirm before sending the resume out.
 No metrics, percentages, client names, job titles or dates were invented. Every
 number used comes from the CV or the sources above.
 
-## Confirm these
+## Confirm these (status after your review)
 
-Skills and claims marked here were **inferred** rather than stated outright.
-They appear as normal text in the resume, so check each one is true:
+Resolved by you — no further action needed:
 
-1. **Coursework not named on your CV** — Cybersecurity Essentials, Web
-   Development I–II, Algorithms and Data Structures, Fundamentals of Statistics,
-   Computing Project I–II. These are in WPU's published programme structure;
-   confirm you completed them.
-2. **Linux** — "Windows and Linux operating system fundamentals". Your CV names
-   Operating Systems I–II and IT Essentials (Windows) but never Linux.
-3. **TCP/IP, routing and switching** — implied by CCNAv7: Introduction to
-   Networks and Network Operations; not stated in the CV.
-4. **Troubleshooting** — the CV says network operations only.
-5. **SQL and relational database concepts** — from Database Systems coursework;
-   SQL itself is not named anywhere.
-6. **Identity verification, biometric authentication and access control** —
-   inferred from SevisPass and Door-Way check-in work.
-7. **Security documentation and incident reporting** — inferred from Scam
-   Reporter and your technical writing.
-8. **React and TypeScript** — from the bid-a-bilda repo. Confirm you wrote that
-   code and are comfortable being asked about it.
-9. **Python** — from the OTI Architects `build.py` and `tools/dns_plan.py`.
-   Confirm these are your scripts.
-10. **Descriptive statistics** — from Fundamentals of Statistics; confirm you want
-    it framed as a skill.
-11. **Responsive web design** — inferred from the sites in your repos.
-12. **"Built and deployed" / live apps** — Doorly, Counted and SME have GitHub
-    Pages links in their READMEs. Confirm those links are live and public.
-13. **Scam Reporter naming** — a WPU Facebook post describes your scam-reporting
-    work as "DPS Net Online scam reporting system for citizens and ISPs". If
-    DPS Net is the real project name, or if you presented it at WPU's Final Year
-    IT Symposium, say so and it can be added; the resume currently uses the CV's
-    name only.
-14. **TESAS listed twice** — under Education and under Honours & Awards. Remove
-    it from one place if you prefer no duplication.
-15. **PSNA referee email** `hane.kokoha@niucare.com.pg` — copied from the CV; the
-    domain differs from the association's name, so verify it before sending.
-16. **Tagline says "Graduate (Expected April 2027)"** while the summary says
-    "final-year student". Both are accurate; change one if you want a single
-    wording throughout.
+1. **Coursework** (Cybersecurity Essentials, Web Development I–II, Algorithms and Data Structures, Fundamentals of Statistics, Computing Project I–II) — confirmed completed.
+2. **Linux** — kept but softened to "Windows fundamentals and basic Linux (virtual machines)"; you use Kali/Ubuntu in VMs and are not yet proficient.
+3. **TCP/IP, routing and switching** — softened to "basic TCP/IP and network fundamentals"; networking done but not in depth.
+4. **Troubleshooting** — removed from the skills list (you said not enough to call it troubleshooting).
+5. **SQL and relational database concepts** — confirmed, kept.
+6. **Identity verification, biometric authentication and access control** — confirmed, kept.
+7. **React and TypeScript** — kept in skills because bid-a-bilda uses them, but flagged: these were **AI-assisted ("vibecoded")**. Be ready to speak to the code or drop the skill before sending out.
+8. **Python** — kept (OTI Architects `build.py`, `tools/dns_plan.py`), but flagged as **AI-assisted ("vibecoded")**.
+9. **Descriptive statistics** — confirmed, kept.
+10. **Responsive web design** — confirmed, kept.
+11. **Built and deployed / live apps** — confirmed Doorly, Counted and SME GitHub Pages links are live and public.
+12. **Scam Reporter naming** — "DPS Net" confirmed as the real project name; added to the project title ("Scam Reporter (DPS Net)").
+13. **TESAS** — confirmed it is a scholarship; kept under both Education and Honours & Awards.
+14. **PSNA referee email** `hane.kokoha@niucare.com.pg` — confirmed, kept.
+15. **Tagline** — "Cybersecurity Graduate (Expected April 2027)" plus "final-year student" in the summary; both accurate (finish academic year 2026, graduate 2027).
+
+Removed by you:
+- **Security documentation and incident reporting** — removed from skills (item 6 in the original list).
+
+Still your call before sending out:
+- **Inferred-skill marking** — left unmarked in the PDF (cleaner for ATS); all inferred skills are flagged here. You had not heard of marking them, so the default (unmarked) is kept.
+- **Omitted projects** — NoteKeep, Pine, Strength Training and Tally Counter remain omitted (confirmed).
+- **DOCX pagination** — not verified here (no Word/LibreOffice); open the `.docx` and confirm ~2 pages.
+
+## Vibecoded / AI-assisted skills (flagged)
+React, TypeScript and Python are listed as skills because public repos use them, but you described that code as vibecoded. If an employer asks you to explain it, be honest or remove those three skills before applying.
+
+## Portfolio change
+- All project cards link to live sites only; source-code links removed. OTI Architects treated as client work (no source code exposed).
+- Resume download now points at `resume/Avaneesh-Oti-Resume.pdf` (the new ATS build); the stale `assets/Avaneesh-Oti-Resume.pdf` was removed.
